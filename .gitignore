@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pkl
+data/*.csv
+db/alerts.db
+get-pip.py
+.qodo/
+test_data.py
